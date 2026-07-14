@@ -1,0 +1,12 @@
+{
+  "name": "tripilot-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TripPilot AI — AI travel planner website with a serverless chat proxy",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
